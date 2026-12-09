@@ -1,0 +1,10 @@
+{
+  "artifact": "results/predictions/heldout_decisions_v1.csv",
+  "n_rows": 418,
+  "split_included": "test_only",
+  "model_version": "mkt_two_stage_pca_v1",
+  "stage2_model_selected": "LogisticRegression",
+  "anomaly_threshold_tau": 0.2861393358232933,
+  "sha256": "a793678b46ed32e04462e942949076984614f6e27b8d60138556302979354668",
+  "chronology_caveat": "Decisions are computed per completed execution from the frozen test split; any sequential ordering assembled for replay is illustrative, not a verified real-time stream."
+}

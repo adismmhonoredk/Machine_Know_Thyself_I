@@ -1,0 +1,86 @@
+[
+  {
+    "sensor":"actual_current_0",
+    "physical_group":"joint_current (A)",
+    "train_mean":-0.0241,
+    "train_std":0.2788,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_current_1",
+    "physical_group":"joint_current (A)",
+    "train_mean":-0.7652,
+    "train_std":1.4173,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_current_2",
+    "physical_group":"joint_current (A)",
+    "train_mean":-0.4691,
+    "train_std":1.174,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_current_3",
+    "physical_group":"joint_current (A)",
+    "train_mean":0.0369,
+    "train_std":0.6449,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_current_4",
+    "physical_group":"joint_current (A)",
+    "train_mean":0.0227,
+    "train_std":0.3167,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_current_5",
+    "physical_group":"joint_current (A)",
+    "train_mean":0.0423,
+    "train_std":0.1788,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_0",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":0.1314,
+    "train_std":4.2326,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_1",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":0.8818,
+    "train_std":4.2307,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_2",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":7.6272,
+    "train_std":11.6805,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_3",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":-0.2712,
+    "train_std":0.7737,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_4",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":0.1373,
+    "train_std":0.6547,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  },
+  {
+    "sensor":"actual_TCP_force_5",
+    "physical_group":"TCP_force_or_moment (N \/ Nm)",
+    "train_mean":0.0066,
+    "train_std":0.2426,
+    "source":"AURSAD RTDE telemetry [R1, R5]"
+  }
+]

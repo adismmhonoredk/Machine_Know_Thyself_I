@@ -1,0 +1,4 @@
+representation,dimensions,train_silhouette,train_ARI_posthoc
+Standardized features (all cols),73,0.2954,0.0015
+PCA retaining >=80% variance (k=8),8,0.3959,0.0015
+PCA retaining >=90% variance (k=13),13,0.3472,0.0015

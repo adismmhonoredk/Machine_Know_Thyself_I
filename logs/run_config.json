@@ -1,0 +1,7 @@
+{
+  "project": "Machine, Know Thyself",
+  "dataset": "AURSAD v1.1",
+  "doi": "10.5281/zenodo.4559556",
+  "seed": 42,
+  "dataset_path": "/content/drive/MyDrive/Machine_Know_Thyself/data/raw/AURSAD.h5"
+}

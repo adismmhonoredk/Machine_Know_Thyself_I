@@ -1,0 +1,37 @@
+{
+  "completed_utc": "2026-11-22T04:08:30.366203+00:00",
+  "test_executions": 418,
+  "test_results": [
+    {
+      "Experiment": "Anomaly detection",
+      "Metric": "ROC-AUC",
+      "TEST result": 0.6946
+    },
+    {
+      "Experiment": "Anomaly detection",
+      "Metric": "PR-AUC",
+      "TEST result": 0.5947
+    },
+    {
+      "Experiment": "Anomaly detection",
+      "Metric": "Fault recall",
+      "TEST result": 0.3214
+    },
+    {
+      "Experiment": "Known-fault isolation",
+      "Metric": "Macro-F1",
+      "TEST result": 0.6557
+    },
+    {
+      "Experiment": "Gated two-stage system",
+      "Metric": "Macro-F1",
+      "TEST result": 0.4633
+    },
+    {
+      "Experiment": "Direct logistic regression",
+      "Metric": "Macro-F1",
+      "TEST result": 0.504
+    }
+  ],
+  "model_file": "/content/drive/MyDrive/Machine_Know_Thyself/results/models/robot_fault_models.joblib"
+}

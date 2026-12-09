@@ -1,0 +1,7 @@
+Experiment,Metric,TEST result
+Anomaly detection,ROC-AUC,0.6946
+Anomaly detection,PR-AUC,0.5947
+Anomaly detection,Fault recall,0.3214
+Known-fault isolation,Macro-F1,0.6557
+Gated two-stage system,Macro-F1,0.4633
+Direct logistic regression,Macro-F1,0.504

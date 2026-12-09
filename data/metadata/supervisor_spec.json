@@ -1,0 +1,140 @@
+{
+  "states": [
+    "RUNNING",
+    "STOPPED",
+    "INSPECTION",
+    "READY"
+  ],
+  "initial_state": "RUNNING",
+  "events": [
+    "nominal_ok",
+    "fault_alarm",
+    "acknowledge",
+    "inspection_passed",
+    "authorize_reset"
+  ],
+  "safety_invariant": "After a fault-induced stop (RUNNING -fault_alarm-> STOPPED), returning to RUNNING requires STOPPED -acknowledge-> INSPECTION -inspection_passed-> READY -authorize_reset-> RUNNING.",
+  "scope_caveat": "Abstract discrete supervisor only; does not verify ML accuracy, sensor validity, or physical robot safety.",
+  "transitions": [
+    {
+      "state": "RUNNING",
+      "event": "nominal_ok",
+      "next_state": "RUNNING",
+      "action": "continue_cycle"
+    },
+    {
+      "state": "RUNNING",
+      "event": "fault_alarm",
+      "next_state": "STOPPED",
+      "action": "halt_on_fault_alarm"
+    },
+    {
+      "state": "RUNNING",
+      "event": "acknowledge",
+      "next_state": "RUNNING",
+      "action": "ignore_operator_event_while_running"
+    },
+    {
+      "state": "RUNNING",
+      "event": "inspection_passed",
+      "next_state": "RUNNING",
+      "action": "ignore_operator_event_while_running"
+    },
+    {
+      "state": "RUNNING",
+      "event": "authorize_reset",
+      "next_state": "RUNNING",
+      "action": "ignore_operator_event_while_running"
+    },
+    {
+      "state": "STOPPED",
+      "event": "nominal_ok",
+      "next_state": "STOPPED",
+      "action": "hold_stopped_until_acknowledged"
+    },
+    {
+      "state": "STOPPED",
+      "event": "fault_alarm",
+      "next_state": "STOPPED",
+      "action": "hold_stopped_until_acknowledged"
+    },
+    {
+      "state": "STOPPED",
+      "event": "acknowledge",
+      "next_state": "INSPECTION",
+      "action": "begin_inspection"
+    },
+    {
+      "state": "STOPPED",
+      "event": "inspection_passed",
+      "next_state": "STOPPED",
+      "action": "hold_stopped_until_acknowledged"
+    },
+    {
+      "state": "STOPPED",
+      "event": "authorize_reset",
+      "next_state": "STOPPED",
+      "action": "hold_stopped_until_acknowledged"
+    },
+    {
+      "state": "INSPECTION",
+      "event": "nominal_ok",
+      "next_state": "INSPECTION",
+      "action": "await_inspection_passed"
+    },
+    {
+      "state": "INSPECTION",
+      "event": "fault_alarm",
+      "next_state": "STOPPED",
+      "action": "re_stop_on_new_fault_alarm"
+    },
+    {
+      "state": "INSPECTION",
+      "event": "acknowledge",
+      "next_state": "INSPECTION",
+      "action": "await_inspection_passed"
+    },
+    {
+      "state": "INSPECTION",
+      "event": "inspection_passed",
+      "next_state": "READY",
+      "action": "mark_ready_after_inspection"
+    },
+    {
+      "state": "INSPECTION",
+      "event": "authorize_reset",
+      "next_state": "INSPECTION",
+      "action": "await_inspection_passed"
+    },
+    {
+      "state": "READY",
+      "event": "nominal_ok",
+      "next_state": "READY",
+      "action": "await_authorize_reset"
+    },
+    {
+      "state": "READY",
+      "event": "fault_alarm",
+      "next_state": "STOPPED",
+      "action": "halt_on_fault_alarm"
+    },
+    {
+      "state": "READY",
+      "event": "acknowledge",
+      "next_state": "READY",
+      "action": "await_authorize_reset"
+    },
+    {
+      "state": "READY",
+      "event": "inspection_passed",
+      "next_state": "READY",
+      "action": "await_authorize_reset"
+    },
+    {
+      "state": "READY",
+      "event": "authorize_reset",
+      "next_state": "RUNNING",
+      "action": "resume_running"
+    }
+  ]
+}

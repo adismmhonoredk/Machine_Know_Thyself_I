@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+._*
+.ipynb_checkpoints/
+__pycache__/
+data/raw/
+*.asv
+slprj/
+*.slxc

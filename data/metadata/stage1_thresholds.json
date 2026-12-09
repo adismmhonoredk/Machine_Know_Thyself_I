@@ -1,0 +1,10 @@
+{
+  "target_normal_fpr": 0.05,
+  "quantile": 0.95,
+  "pca_k": 13,
+  "pca_tau": 0.2861393358232933,
+  "pca_cal_normal_n": 281,
+  "baseline_signal": "actual_TCP_force_2_max",
+  "baseline_tau": 1.3382632804438475,
+  "baseline_cal_normal_n": 281
+}

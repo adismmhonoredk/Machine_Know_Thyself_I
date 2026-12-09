@@ -1,0 +1,4 @@
+Fault,TEST executions,Detected,Detection rate
+damaged_screw,54,3,0.0556
+extra_assembly,43,5,0.1163
+missing_screw,43,37,0.8605

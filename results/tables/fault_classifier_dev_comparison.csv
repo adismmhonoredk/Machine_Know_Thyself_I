@@ -1,0 +1,5 @@
+model,dev_macro_f1,dev_balanced_acc
+Dummy (most_frequent),0.1571,0.3333
+LogisticRegression,0.7106,0.7166
+DecisionTree (max_depth=3),0.6981,0.7113
+"RandomForest (n_estimators=100, max_depth=6)",0.6533,0.6713
